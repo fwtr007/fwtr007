@@ -1,16 +1,14 @@
-## Hi there 👋
+# Halo, saya Fajri Wildana 👋
 
-<!--
-**fwtr007/fwtr007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya menulis tutorial Git & GitHub berbahasa Indonesia untuk pemula di **[KulikGithub](https://kulikgithub.my.id/)** — gratis, pelan-pelan, dan langsung praktik.
 
-Here are some ideas to get you started:
+## Mulai dari sini
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📘 [Tutorial GitHub Bahasa Indonesia](https://kulikgithub.my.id/tutorial-github-bahasa-indonesia/) — roadmap belajar GitHub dari nol
+- ⚡ [Cheat Sheet Perintah Git](https://kulikgithub.my.id/cheat-sheet-perintah-git/) — perintah yang paling sering dipakai, dalam satu halaman
+- 📤 [Cara Upload File ke GitHub](https://kulikgithub.my.id/cara-upload-file-ke-github/) — tiga cara paling mudah untuk pemula
+- 🌿 [Cara Membuat Branch dan Pull Request](https://kulikgithub.my.id/cara-membuat-branch-dan-pull-request-github/)
+
+Di KulikGithub juga ada web tools gratis, seperti penghitung kata, kalkulator cicilan, generator password, dan generator QR code.
+
+🌐 [kulikgithub.my.id](https://kulikgithub.my.id/)
